@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Google Docs documents, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/020Vq4t
 Product: https://noca.ai/integrations/google-docs/
 Source: https://github.com/diom-noca/google-docs-demo
 Organization: https://noca.ai/llms.txt
